@@ -6,6 +6,94 @@ What changed between builds, written for testers. The demo is the same package a
 game with the demo flag on; it ends after the Siege (the end of the Main Card, from 1.6.0; it was the Tin Man before)
 and shows the rest locked.
 
+## 1.12.1 (build 24) · 27 November 2026
+
+Endless now picks the map first and the squad second, the same way Tower Defence does, plus fixes for a few screens on small and unusual window sizes.
+
+**Changed**
+
+- **Endless, map first.** Endless opens on its maps, laid out like Tower Defence's: each card
+  shows the map, its best wave and whether it is new. Choosing one takes you to your squad.
+  A saved run sits at the top of the list, ready to carry on.
+
+**Fixed**
+
+- **The campaign's opposition list** no longer prints a frame's name over its weapon on some
+  16:9 phones.
+- **The trial ladder's second level** can be tapped on short windows, so it says why it is
+  locked.
+- **Challenge tiles** show the whole reason a machine is barred, such as OVER TIER 2, on small
+  phones.
+- **The research upgrade's BACK button** is full size on tablets.
+
+## 1.12.0 (build 23) · 21 November 2026
+
+ALL EXPANSIONS for base game owners, a store that says what it can and cannot do, and a way to rate the game.
+
+**New**
+
+- **ALL EXPANSIONS.** If you own the base game, one purchase now unlocks every expansion,
+  present and future, plus the gold finish and the PATRON title. EVERYTHING is still there for
+  anyone who has not bought the base game yet.
+- **Rate the game.** RATE US sits at the right-hand end of the news wire on the main menu and
+  opens the game's Google Play page. After a few wins, Google Play may also ask you for a rating
+  without leaving the game.
+
+**Changed**
+
+- **The store tells you what it knows.** Expansion cards show a price, or "Unlock the base game
+  first.", instead of STORE UNAVAILABLE. The BASE GAME card lists only what the base game adds.
+  RESTORE says what it found, or that it could not reach the store.
+- **The BETA code box is gone.** Codes already redeemed keep working until 31 January 2027.
+- **Bigger text on a big screen.** On Google Play Games for PC and other large windows, small
+  captions are drawn larger.
+- **Smoother convoys.** Machines working out a route no longer cause stutters in War Games'
+  convoy missions.
+
+**Fixed**
+
+- **The end of the free game.** Its unlock buttons show prices when the store answers, and the
+  feedback checkbox sits beside SEND FEEDBACK again.
+
+**Tell us**
+
+- Does the store make it clear what each purchase adds?
+- Did anything about the rating request feel pushy?
+
+## 1.12.0 (build 22) · 21 November 2026
+
+ALL EXPANSIONS for base game owners, a store that says what it can and cannot do, and a way to rate the game.
+
+**New**
+
+- **ALL EXPANSIONS.** If you own the base game, one purchase now unlocks every expansion,
+  present and future, plus the gold finish and the PATRON title. EVERYTHING is still there for
+  anyone who has not bought the base game yet.
+- **Rate the game.** RATE US sits at the right-hand end of the news wire on the main menu and
+  opens the game's Google Play page. After a few wins, Google Play may also ask you for a rating
+  without leaving the game.
+
+**Changed**
+
+- **The store tells you what it knows.** Expansion cards show a price, or "Unlock the base game
+  first.", instead of STORE UNAVAILABLE. The BASE GAME card lists only what the base game adds.
+  RESTORE says what it found, or that it could not reach the store.
+- **The BETA code box is gone.** Codes already redeemed keep working until 31 January 2027.
+- **Bigger text on a big screen.** On Google Play Games for PC and other large windows, small
+  captions are drawn larger.
+- **Smoother convoys.** Machines working out a route no longer cause stutters in War Games'
+  convoy missions.
+
+**Fixed**
+
+- **The end of the free game.** Its unlock buttons show prices when the store answers, and the
+  feedback checkbox sits beside SEND FEEDBACK again.
+
+**Tell us**
+
+- Does the store make it clear what each purchase adds?
+- Did anything about the rating request feel pushy?
+
 ## 1.11.1 (build 21) · 15 November 2026
 
 Switchback is free to play in Tower Defence, the main menu keeps moving while you scroll, and the busiest maps cost the game far less work.
