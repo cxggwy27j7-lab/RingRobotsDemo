@@ -6,6 +6,25 @@ What changed between builds, written for testers. The demo is the same package a
 game with the demo flag on; it ends after the Siege (the end of the Main Card, from 1.6.0; it was the Tin Man before)
 and shows the rest locked.
 
+## 1.12.2 (build 25) · 19 December 2026
+
+If the game ever stops, it now says so and offers to send a crash report, and launch is gentler on phones with less powerful graphics.
+
+**Changed**
+
+- **Crash reports.** If the game stops, whether the screen freezes, the picture dies or the whole
+  app closes, it now says so and offers RESTART and SEND CRASH REPORT. A report is an email you
+  read and send yourself, so nothing leaves your phone unless you press send. If the app closed,
+  it asks once, the next time you open it.
+
+**Fixed**
+
+- **Launch** loads the game's art one piece at a time instead of all at once, which should stop
+  the freezes some phones hit while starting up. The studio card may take a moment longer to
+  appear.
+- **A frozen picture.** An error while drawing could stop the picture for good while the music
+  kept playing. The game now notices and offers a restart.
+
 ## 1.12.1 (build 24) · 27 November 2026
 
 Endless now picks the map first and the squad second, the same way Tower Defence does, plus fixes for a few screens on small and unusual window sizes.
